@@ -3,6 +3,7 @@
   <autodelete>true</autodelete>
   <getffmpeg>true</getffmpeg>
   <getytdl>true</getytdl>
+  <getdeno>true</getdeno>
   <ytdlpchannel>stable</ytdlpchannel>
   <githubtoken>unset</githubtoken>
 </settings>
