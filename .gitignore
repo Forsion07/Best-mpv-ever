@@ -1,0 +1,9 @@
+doc/
+Portable_config/cache/
+Portable_config/download/
+Portable_config/watch_later/
+Portable_config/scripts/uosc_waveform/cache/
+
+*.exe
+*.com
+Cookies.txt
