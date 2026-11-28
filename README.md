@@ -3,7 +3,10 @@ simply best mpv setup ever made
 
 <img width="600" height="750" alt="KLIwaoSeAqADaNl0X87YttZaSDD0_FuUa8ERxXxYcBJfPZaS4ZHB_9xba20j5zquc_cVCCnnLwmGE6XLIZJgNYh5" src="https://github.com/user-attachments/assets/8267354c-2a88-415b-b356-42f45fa726bb" />
 
-update-ALL.bat - обновить плеере и мой конфиг.
+Скачать архив, разархивировать куда надо и обязательно нажать на update-ALL.bat!
+<img width="505" height="427" alt="zen_7cjM3Hl0q6" src="https://github.com/user-attachments/assets/19375a83-c80a-4157-aedf-cddf342497cd" />
+
+update-ALL.bat - обновить плеер и мой конфиг.
 
 updater.bat - скачивает вирусы.
 
