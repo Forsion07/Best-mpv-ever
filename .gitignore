@@ -5,6 +5,7 @@ Portable_config/watch_later/
 Portable_config/scripts/uosc_waveform/cache/
 
 *.exe
+!Portable_config/scripts/uosc/bin/ziggy-windows.exe
+*.dll
 *.com
-*.bckp
 Cookies.txt

@@ -638,7 +638,10 @@ function Upgrade-Mpv {
 }
 
 function Upgrade-Ytplugin {
-
+    if (Check-Ytplugin-In-System) {
+        Write-Host "yt-dlp.exe or youtube-dl.exe already exists in your system, skip the update check." -ForegroundColor Green
+        return
+    }
     $yt = Check-Ytplugin
     if ($yt) {
         $latest_release = Get-Latest-Ytplugin((Get-Item $yt).BaseName)
